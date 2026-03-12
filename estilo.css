@@ -1,0 +1,194 @@
+body{
+background:#f3f3f3;
+font-family:Arial;
+}
+
+/* CONTENEDOR */
+
+.contenedor{
+display:flex;
+justify-content:center;
+gap:40px;
+margin-top:120px;
+}
+
+/* TARJETAS */
+
+.tarjeta{
+background:white;
+width:300px;
+padding:40px;
+padding-bottom:90px;
+text-align:center;
+border-radius:10px;
+box-shadow:0 12px 25px rgba(0,0,0,0.1);
+position:relative;
+}
+
+/* BARRA DE COLOR */
+
+.tarjeta::before{
+content:"";
+position:absolute;
+left:0;
+top:0;
+width:6px;
+height:100%;
+}
+
+.tarjeta1::before{
+background:#2eccb0;
+}
+
+.tarjeta2::before{
+background:#ff5a3c;
+}
+
+.tarjeta3::before{
+background:#f4a62a;
+}
+
+/* CUADRO DETRAS DEL PRODUCTO */
+.imagen{
+background:#f3f3f3;
+width:240px;
+height:150px;
+border-radius:10px;
+display:flex;
+align-items:center;
+justify-content:center;
+margin:auto;
+margin-bottom:25px;
+position:relative;
+overflow:visible;
+}
+
+/* IMAGEN DEL PRODUCTO */
+.tarjeta img{
+width:180px;
+position:relative;
+top:-20px;
+filter: drop-shadow(0px 15px 10px rgba(0,0,0,0.3));
+}
+
+/* PUNTO DE COLOR */
+.punto{
+width:10px;
+height:10px;
+border-radius:50%;
+position:absolute;
+bottom:10px;
+left:10px;
+}
+
+.tarjeta1 .punto{
+background:#2eccb0;
+}
+
+.tarjeta2 .punto{
+background:#ff5a3c;
+}
+
+.tarjeta3 .punto{
+background:#f4a62a;
+}
+
+/* TITULO */
+h3{
+letter-spacing:2px;
+font-size:18px;
+margin:10px 0;
+}
+
+/* DESCRIPCION */
+.descripcion{
+font-size:13px;
+color:gray;
+margin-bottom:10px;
+}
+
+/* PRECIO */
+.precio{
+font-size:22px;
+font-weight:bold;
+margin:10px 0;
+transition:0.3s;
+}
+
+/* ESTRELLAS */
+.rating{
+direction:rtl;
+font-size:22px;
+margin:10px 0;
+}
+
+.rating input{
+display:none;
+}
+
+.rating label{
+color:#ccc;
+cursor:pointer;
+}
+
+.rating input:checked ~ label{
+color:orange;
+}
+
+.rating label:hover,
+.rating label:hover ~ label{
+color:orange;
+}
+
+/* BOTON */
+.boton{
+position:absolute;
+bottom:0;
+left:0;
+right:0;
+padding:16px;
+color:white;
+text-decoration:none;
+font-size:13px;
+font-weight:bold;
+border-radius:0 0 10px 10px;
+}
+
+/* COLORES BOTON */
+.tarjeta1 .boton{
+background:#2eccb0;
+}
+
+.tarjeta2 .boton{
+background:#ff5a3c;
+}
+
+.tarjeta3 .boton{
+background:#f4a62a;
+}
+
+/* HOVER PRECIO */
+.tarjeta1:hover .precio{
+color:#2eccb0;
+}
+
+.tarjeta2:hover .precio{
+color:#ff5a3c;
+}
+
+.tarjeta3:hover .precio{
+color:#f4a62a;
+}
+
+/* HOVER BOTON */
+.tarjeta1:hover .boton{
+background:#27b39a;
+}
+
+.tarjeta2:hover .boton{
+background:#e14a2f;
+}
+
+.tarjeta3:hover .boton{
+background:#d99524;
+}
